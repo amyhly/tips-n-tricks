@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Tips N Tricks</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="login-page" data-page="login">
+  <main class="login-card panel">
+    <a class="brand login-brand" href="index.html">Tips <span>N</span> Tricks</a>
+    <p class="eyebrow">A LITTLE KNOW-HOW GOES A LONG WAY</p>
+    <h1>Welcome back</h1>
+    <p class="muted">Sign in to manage your tips and tags.</p>
+    <form id="login-form">
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+      <button class="button button-primary button-full" type="submit">Sign in</button>
+      <button class="button button-secondary button-full" id="guest-login" type="button">Continue as guest</button>
+    </form>
+  </main>
+  <script type="module" src="js/ui.js?v=2"></script>
+</body>
+</html>

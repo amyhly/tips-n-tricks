@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tags | Tips N Tricks</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="seed">
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">Tips <span>N</span> Tricks</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="dashboard.html">Home</a>
+      <a href="seed.html" aria-current="page">Tags</a>
+      <button class="nav-button" type="button" data-sign-out>Sign Out</button>
+    </nav>
+  </header>
+  <main class="page-shell narrow-shell">
+    <div class="page-heading"><h1>Manage tags</h1></div>
+    <p class="status-message" id="seed-status" role="status" aria-live="polite"></p>
+
+    <div class="tag-columns" style="margin-top: 2rem;">
+      <section class="panel tag-manager" aria-labelledby="topics-title">
+        <p class="eyebrow">WHAT'S THE TIP ABOUT?</p>
+        <h2 id="topics-title">Topic tags</h2>
+        <form class="tag-form" id="topic-tag-form">
+          <label for="topic-tag-name">Add a topic tag</label>
+          <div class="input-with-button">
+            <input id="topic-tag-name" name="name" type="text" maxlength="40" required>
+            <button class="button button-primary" type="submit">Add</button>
+          </div>
+        </form>
+        <ul class="managed-tag-list" id="topic-tag-list"></ul>
+      </section>
+      <section class="panel tag-manager" aria-labelledby="occupations-title">
+        <p class="eyebrow">WHO IS IT FOR?</p>
+        <h2 id="occupations-title">Occupation tags</h2>
+        <form class="tag-form" id="occupation-tag-form">
+          <label for="occupation-tag-name">Add an occupation tag</label>
+          <div class="input-with-button">
+            <input id="occupation-tag-name" name="name" type="text" maxlength="40" required>
+            <button class="button button-primary" type="submit">Add</button>
+          </div>
+        </form>
+        <ul class="managed-tag-list" id="occupation-tag-list"></ul>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="js/ui.js?v=2"></script>
+</body>
+</html>

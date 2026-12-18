@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Tips N Tricks</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="dashboard">
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">Tips <span>N</span> Tricks</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="dashboard.html" aria-current="page">Home</a>
+      <a href="seed.html">Tags</a>
+      <button class="nav-button" type="button" data-sign-out>Sign Out</button>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <div class="page-heading">
+      <div>
+        <p class="eyebrow">HOME PAGE</p>
+        <h1>Dashboard</h1>
+      </div>
+      <button class="button button-primary" id="new-post" type="button"><span aria-hidden="true">+</span> Create a post</button>
+    </div>
+    <p class="status-message" id="page-status" role="status" aria-live="polite"></p>
+
+    <div class="dashboard-layout">
+      <aside class="profile-card panel" aria-labelledby="profile-title">
+        <h2 class="panel-title" id="profile-title">Your profile</h2>
+        <img class="avatar" id="profile-avatar" src="" alt="Profile picture">
+        <p class="profile-name" id="profile-name">Loading profile...</p>
+        <p class="muted" id="profile-email"></p>
+        <p class="post-count"><strong id="profile-post-count">0</strong> posts</p>
+        <button class="button button-secondary button-full" id="edit-profile" type="button">Edit profile</button>
+      </aside>
+
+      <section class="posts-section" aria-labelledby="posts-title">
+        <div class="section-heading"><h2 id="posts-title">Your posts</h2></div>
+        <div class="post-list" id="post-list" aria-live="polite"></div>
+        <p class="empty-state panel" id="posts-empty" hidden>You haven't made any posts yet.</p>
+      </section>
+    </div>
+
+  </main>
+
+  <dialog class="profile-dialog" id="profile-dialog" aria-labelledby="edit-profile-title">
+    <form id="profile-form">
+      <div class="dialog-heading">
+        <h2 id="edit-profile-title">Edit profile</h2>
+        <button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">x</button>
+      </div>
+      <label for="display-name">Display name</label>
+      <input id="display-name" name="displayName" type="text" maxlength="60" required>
+      <label for="profile-picture">Profile picture</label>
+      <input id="profile-picture" name="profilePicture" type="file" accept="image/*">
+      <p class="form-message" id="profile-message" role="status" aria-live="polite"></p>
+      <div class="form-actions">
+        <button class="button button-secondary" type="button" data-close-dialog>Cancel</button>
+        <button class="button button-primary" type="submit">Save changes</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="profile-dialog post-dialog" id="post-dialog" aria-labelledby="post-dialog-title">
+    <form id="post-form">
+      <div class="dialog-heading">
+        <h2 id="post-dialog-title">Create a post</h2>
+        <button class="icon-button" type="button" data-close-post aria-label="Close dialog">x</button>
+      </div>
+      <label for="post-title">Title / Subject</label>
+      <input id="post-title" name="title" type="text" maxlength="120" required>
+      <label for="post-body">Share Your Wisdom</label>
+      <textarea id="post-body" name="body" rows="7" maxlength="10000" placeholder="Share a practical tip or trick. For example: Break a big task into one small next step, finish it, then use that momentum to continue." required></textarea>
+      <fieldset class="tag-fieldset">
+        <legend>Topic Tags</legend>
+        <input id="topic-tag-search" class="tag-search" type="search" placeholder="Search topic tags">
+        <div class="choice-list" id="topic-choices"></div>
+        <p class="no-tag-found" id="topic-no-tag-found" hidden>No tag found.</p>
+        <div class="selected-tags" id="topic-selected-tags" aria-live="polite"></div>
+      </fieldset>
+      <fieldset class="tag-fieldset">
+        <legend>Occupation Tags</legend>
+        <input id="occupation-tag-search" class="tag-search" type="search" placeholder="Search occupation tags">
+        <div class="choice-list" id="occupation-choices"></div>
+        <p class="no-tag-found" id="occupation-no-tag-found" hidden>No tag found.</p>
+        <div class="selected-tags" id="occupation-selected-tags" aria-live="polite"></div>
+      </fieldset>
+      <p class="form-message" id="post-message" role="status" aria-live="polite"></p>
+      <div class="form-actions">
+        <button class="button button-secondary" type="button" data-close-post>Cancel</button>
+        <button class="button button-primary" type="submit" id="submit-post">Publish post</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/ui.js?v=2"></script>
+</body>
+</html>
